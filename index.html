@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>STEM Strand | TNTS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <img src="LOGO.png" alt="PIN-A-CODE Logo">
+    <span>PIN-A-CODE</span>
+  </div>
+
+  <h1>STEM Strand</h1>
+  <p>Tanza National Trade School</p>
+</header>
+
+<section class="content">
+
+  <!-- STEM Image FIRST for mobile -->
+  <div class="image">
+    <img src="STEM.png" alt="STEM Strand">
+  </div>
+
+  <div class="text">
+    <h2>About STEM</h2>
+    <p>
+      The STEM strand is designed for students who are interested in SCIENCE, TECHNOLOGY,
+      ENGINEERING, and MATHEMATICS. It focuses on developing problem-solving,
+      critical thinking, and analytical skills through subjects like biology, chemistry,
+      physics, calculus, and research. This strand prepares students for careers that require
+      innovation and technical expertise.
+    </p>
+    <p>
+      Students in STEM often pursue courses such as engineering, medicine, information
+      technology, architecture, and other science-related fields. The strand helps learners
+      understand how scientific concepts and technology are applied in real-life situations
+      and future industries.
+    </p>
+
+    <h2>Possible Fields</h2>
+
+    <div class="fields">
+      <div class="field">
+        <img src="ENGINEERING.png" alt="Engineering">
+        <span class="field-name">Engineering</span>
+      </div>
+      <div class="field">
+        <img src="MEDICINE.png" alt="Medicine">
+        <span class="field-name">Medicine</span>
+      </div>
+      <div class="field">
+        <img src="COMPUTER SCIENCE.png" alt="Computer Science">
+        <span class="field-name">Computer Science</span>
+      </div>
+      <div class="field">
+        <img src="ARCHITECTURE.png" alt="Architecture">
+        <span class="field-name">Architecture</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 PIN-A-CODE – STEM</p>
+</footer>
+
+<script>
+  const fields = document.querySelectorAll('.field');
+
+  fields.forEach(field => {
+    field.addEventListener('click', () => {
+      fields.forEach(f => f.classList.remove('active'));
+      field.classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
